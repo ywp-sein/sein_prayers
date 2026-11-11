@@ -78,3 +78,4 @@ This is the space for weekly prayers.
 - [73 Painting colors](73.md)
 - [74 Do You Believe](74.md)
 - [75 Tear Down the Walls](75.md)
+- [76 Give](76.md)

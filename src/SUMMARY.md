@@ -84,4 +84,5 @@
     - [73 Painting colors](weekly/73.md)
     - [74 Do You Believe](weekly/74.md)
     - [75 Tear Down the Walls](weekly/75.md)
+    - [76 Give](weekly/76.md)
 
