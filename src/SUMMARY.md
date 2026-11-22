@@ -85,4 +85,5 @@
     - [74 Do You Believe](weekly/74.md)
     - [75 Tear Down the Walls](weekly/75.md)
     - [76 Give](weekly/76.md)
+    - [77 Love Our Neighbors](weekly/77.md)
 

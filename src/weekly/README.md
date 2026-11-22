@@ -79,3 +79,4 @@ This is the space for weekly prayers.
 - [74 Do You Believe](74.md)
 - [75 Tear Down the Walls](75.md)
 - [76 Give](76.md)
+- [77 Love Our Neighbors](77.md)
