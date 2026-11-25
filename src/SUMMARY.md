@@ -86,4 +86,5 @@
     - [75 Tear Down the Walls](weekly/75.md)
     - [76 Give](weekly/76.md)
     - [77 Love Our Neighbors](weekly/77.md)
+    - [78 I'll Sing of Your Love and Justice](weekly/78.md)
 

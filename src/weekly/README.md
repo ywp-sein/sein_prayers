@@ -80,3 +80,4 @@ This is the space for weekly prayers.
 - [75 Tear Down the Walls](75.md)
 - [76 Give](76.md)
 - [77 Love Our Neighbors](77.md)
+- [78 I'll Sing of Your Love and Justice](78.md)
