@@ -82,3 +82,4 @@ This is the space for weekly prayers.
 - [77 Love Our Neighbors](77.md)
 - [78 I'll Sing of Your Love and Justice](78.md)
 - [79 Our Father](79.md)
+- [80 Abundant Joy](80.md)
