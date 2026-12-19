@@ -89,4 +89,5 @@
     - [78 I'll Sing of Your Love and Justice](weekly/78.md)
     - [79 Our Father](weekly/79.md)
     - [80 Abundant Joy](weekly/80.md)
+    - [81 Unique](weekly/81.md)
 
